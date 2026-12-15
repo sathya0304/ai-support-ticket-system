@@ -1,0 +1,153 @@
+ticket_id,created_at,category,priority,status,response_time_hrs,resolution_time_hrs,agent_id,customer_rating,issue_summary
+TKT-006,22-03-2024 13:10,Technical,Low,Resolved,1.9,34.1,AGT-06,2,Dashboard not loading
+TKT-010,18-01-2024 16:31,Technical,Low,Open,3.8,,AGT-02,,Dashboard not loading
+TKT-022,11-03-2024 09:03,Technical,High,Open,5,,AGT-11,,API timeout errors in production
+TKT-024,12-03-2024 18:45,Technical,Medium,Resolved,0.9,14.7,AGT-08,4,Error 500 on checkout page
+TKT-028,26-03-2024 18:19,Technical,Medium,Open,1.7,,AGT-08,,API timeout errors in production
+TKT-030,10-03-2024 12:39,Technical,Low,Resolved,2.7,45,AGT-11,2,Dashboard not loading
+TKT-031,14-01-2024 16:09,Technical,Low,Resolved,1.6,34.2,AGT-05,5,Database connection timeout
+TKT-032,07-01-2024 09:40,Technical,Low,Resolved,4.2,9.8,AGT-07,5,Dashboard not loading
+TKT-035,01-02-2024 18:06,Technical,Low,Open,3.9,,AGT-06,,SSL certificate issue
+TKT-037,30-03-2024 09:24,Technical,Low,Resolved,4.3,24.3,AGT-01,3,Integration broken after version upgrade
+TKT-039,21-02-2024 18:53,Technical,Medium,Resolved,1.8,7.7,AGT-09,4,Data sync not working
+TKT-041,25-01-2024 12:02,Technical,High,Resolved,2.3,8.6,AGT-12,5,Integration broken after version upgrade
+TKT-042,26-03-2024 13:39,Technical,Medium,Resolved,3.4,13.2,AGT-06,4,Error 500 on checkout page
+TKT-043,11-03-2024 10:12,Technical,High,Resolved,3.4,2.9,AGT-07,4,SSL certificate issue
+TKT-045,27-03-2024 11:32,Technical,Medium,Escalated,4,,AGT-08,,Dashboard not loading
+TKT-050,29-02-2024 18:33,Technical,Low,Escalated,3.1,,AGT-09,,Webhook not triggering
+TKT-057,03-02-2024 14:20,Technical,Low,Resolved,2.4,16.2,AGT-04,5,SSL certificate issue
+TKT-058,01-03-2024 08:47,Technical,High,Escalated,0.5,,AGT-09,,Integration broken after version upgrade
+TKT-062,26-01-2024 09:37,Technical,Critical,Resolved,4.2,2.2,AGT-12,4,API timeout errors in production
+TKT-064,22-03-2024 15:45,Technical,Critical,Escalated,2.3,,AGT-03,,Data sync not working
+TKT-066,29-02-2024 17:39,Technical,Low,Resolved,2,12,AGT-11,3,Data sync not working
+TKT-067,17-03-2024 12:35,Technical,Low,Resolved,2.7,21.9,AGT-01,4,Integration broken after version upgrade
+TKT-075,08-01-2024 17:47,Technical,Medium,Resolved,4.7,16.5,AGT-02,3,Dashboard not loading
+TKT-083,02-02-2024 13:07,Technical,Low,Open,4.4,,AGT-07,,System login failure after update
+TKT-087,23-03-2024 10:31,Technical,Critical,Escalated,1.6,,AGT-12,,SSL certificate issue
+TKT-088,01-02-2024 15:35,Technical,Critical,Open,2,,AGT-03,,Database connection timeout
+TKT-091,25-01-2024 11:36,Technical,Critical,Escalated,1.3,,AGT-07,,System login failure after update
+TKT-092,18-02-2024 14:42,Technical,High,Resolved,4.9,84.2,AGT-11,4,API timeout errors in production
+TKT-093,28-02-2024 08:46,Technical,Low,Resolved,2.2,24.7,AGT-03,5,Error 500 on checkout page
+TKT-095,03-03-2024 16:02,Technical,Medium,Resolved,0.5,23.9,AGT-10,5,SSL certificate issue
+TKT-100,26-01-2024 14:54,Technical,High,Resolved,0.7,4.3,AGT-08,4,System login failure after update
+TKT-102,30-01-2024 17:51,Technical,High,Resolved,1.3,9.3,AGT-06,5,Dashboard not loading
+TKT-105,13-02-2024 09:29,Technical,High,Escalated,0.9,,AGT-02,,SSL certificate issue
+TKT-110,05-02-2024 08:44,Technical,Medium,Resolved,1.2,10,AGT-06,5,Error 500 on checkout page
+TKT-116,04-01-2024 08:30,Technical,Medium,Resolved,2.2,11.8,AGT-07,5,Error 500 on checkout page
+TKT-119,30-01-2024 14:21,Technical,Medium,Open,2.1,,AGT-08,,Error 500 on checkout page
+TKT-120,02-02-2024 13:09,Technical,Medium,Resolved,4.6,4.1,AGT-11,2,Error 500 on checkout page
+TKT-122,15-02-2024 09:36,Technical,Medium,Resolved,1.2,4.4,AGT-09,5,Error 500 on checkout page
+TKT-125,19-01-2024 17:42,Technical,Low,Open,0.5,,AGT-07,,System login failure after update
+TKT-128,06-02-2024 18:43,Technical,Medium,Resolved,2.5,76.5,AGT-10,4,System login failure after update
+TKT-137,09-02-2024 15:28,Technical,Medium,Open,0.5,,AGT-01,,API timeout errors in production
+TKT-139,05-03-2024 10:03,Technical,Medium,Open,0.7,,AGT-08,,Error 500 on checkout page
+TKT-141,06-02-2024 14:26,Technical,Medium,Resolved,3.5,9.4,AGT-06,3,Database connection timeout
+TKT-145,18-01-2024 10:04,Technical,Low,Resolved,4.3,40.7,AGT-05,5,System login failure after update
+TKT-149,18-02-2024 16:33,Technical,High,Open,4.8,,AGT-07,,Mobile app crash on startup
+TKT-151,06-03-2024 10:53,Technical,Medium,Open,0.6,,AGT-07,,Webhook not triggering
+TKT-152,23-02-2024 08:25,Technical,Critical,Resolved,2,1.7,AGT-09,3,API timeout errors in production
+TKT-155,20-03-2024 15:04,Technical,Medium,Resolved,4.2,15.9,AGT-02,4,Dashboard not loading
+TKT-156,19-03-2024 13:15,Technical,Medium,Resolved,2.2,23.4,AGT-10,2,Database connection timeout
+TKT-162,17-02-2024 16:17,Technical,High,Resolved,3.7,10,AGT-02,4,Error 500 on checkout page
+TKT-167,14-03-2024 10:33,Technical,High,Open,2.1,,AGT-06,,Integration broken after version upgrade
+TKT-171,16-01-2024 11:50,Technical,Medium,Resolved,1.3,14.6,AGT-03,4,Database connection timeout
+TKT-173,10-01-2024 10:20,Technical,High,Resolved,0.6,2.4,AGT-11,5,Database connection timeout
+TKT-175,07-03-2024 12:54,Technical,Critical,Escalated,1.4,,AGT-02,,Database connection timeout
+TKT-176,08-02-2024 17:34,Technical,Low,Resolved,2.6,10.8,AGT-02,4,Mobile app crash on startup
+TKT-177,13-03-2024 08:52,Technical,High,Escalated,0.6,,AGT-01,,Mobile app crash on startup
+TKT-178,14-03-2024 14:39,Technical,High,Escalated,0.3,,AGT-11,,Database connection timeout
+TKT-179,08-02-2024 15:15,Technical,Medium,Resolved,2.1,5.5,AGT-11,4,Webhook not triggering
+TKT-181,17-02-2024 16:35,Technical,Low,Resolved,1.7,14.9,AGT-02,2,Data sync not working
+TKT-182,23-02-2024 11:55,Technical,High,Escalated,4.1,,AGT-03,,Error 500 on checkout page
+TKT-185,14-01-2024 14:08,Technical,Medium,Open,3.7,,AGT-05,,Error 500 on checkout page
+TKT-189,10-02-2024 10:25,Technical,Critical,Resolved,3.7,5.1,AGT-10,4,Mobile app crash on startup
+TKT-190,03-01-2024 13:21,Technical,Medium,Resolved,0.7,21.8,AGT-11,5,System login failure after update
+TKT-194,13-02-2024 16:22,Technical,Critical,Escalated,3.9,,AGT-11,,Data sync not working
+TKT-196,29-03-2024 15:20,Technical,High,Escalated,1.9,,AGT-08,,Data sync not working
+TKT-197,27-03-2024 16:24,Technical,Low,Escalated,4.1,,AGT-07,,Dashboard not loading
+TKT-198,11-01-2024 13:59,Technical,Low,Open,3.3,,AGT-08,,Integration broken after version upgrade
+TKT-203,24-01-2024 12:56,Technical,High,Resolved,0.2,11.8,AGT-01,3,Database connection timeout
+TKT-206,12-01-2024 14:42,Technical,Medium,Resolved,1.1,7.5,AGT-02,3,Integration broken after version upgrade
+TKT-207,12-02-2024 12:37,Technical,High,Resolved,2.9,3.6,AGT-12,4,Webhook not triggering
+TKT-208,28-03-2024 16:59,Technical,Low,Resolved,3.9,45.4,AGT-12,4,Integration broken after version upgrade
+TKT-215,25-03-2024 16:08,Technical,Low,Resolved,4.3,21.3,AGT-11,2,Integration broken after version upgrade
+TKT-224,23-03-2024 09:59,Technical,Low,Resolved,4.3,12.4,AGT-08,3,Mobile app crash on startup
+TKT-228,17-02-2024 13:26,Technical,Critical,Resolved,2.9,1.9,AGT-01,5,Mobile app crash on startup
+TKT-231,15-02-2024 10:08,Technical,Low,Resolved,2.8,47.6,AGT-12,5,Database connection timeout
+TKT-236,01-02-2024 11:19,Technical,Medium,Resolved,4.2,16.3,AGT-11,1,SSL certificate issue
+TKT-237,01-03-2024 08:40,Technical,Medium,Resolved,3.6,16.2,AGT-01,3,API timeout errors in production
+TKT-244,12-01-2024 08:19,Technical,Medium,Resolved,1.9,6.1,AGT-08,4,Database connection timeout
+TKT-249,24-03-2024 17:08,Technical,Medium,Open,1.7,,AGT-05,,Integration broken after version upgrade
+TKT-250,20-02-2024 13:18,Technical,Medium,Resolved,3.5,7.3,AGT-12,4,SSL certificate issue
+TKT-251,13-03-2024 11:37,Technical,Low,Open,1.1,,AGT-09,,System login failure after update
+TKT-256,29-02-2024 18:37,Technical,Medium,Resolved,2.6,55.5,AGT-12,4,API timeout errors in production
+TKT-258,06-01-2024 09:01,Technical,Low,Resolved,3.3,47.3,AGT-06,3,Dashboard not loading
+TKT-260,19-02-2024 08:45,Technical,Medium,Open,1.2,,AGT-04,,API timeout errors in production
+TKT-264,22-03-2024 16:44,Technical,Low,Resolved,4.7,16.7,AGT-11,3,Webhook not triggering
+TKT-266,26-02-2024 15:10,Technical,High,Open,2.9,,AGT-02,,Integration broken after version upgrade
+TKT-267,29-01-2024 16:18,Technical,Low,Resolved,3.9,25.8,AGT-03,4,Mobile app crash on startup
+TKT-269,05-01-2024 15:16,Technical,High,Resolved,4.3,2.3,AGT-06,5,Integration broken after version upgrade
+TKT-274,22-03-2024 09:25,Technical,Medium,Resolved,3.8,12,AGT-09,4,Mobile app crash on startup
+TKT-278,24-02-2024 11:44,Technical,Medium,Resolved,4.4,21.3,AGT-03,2,Error 500 on checkout page
+TKT-279,26-03-2024 18:10,Technical,Low,Resolved,2.1,14.3,AGT-01,4,API timeout errors in production
+TKT-283,21-03-2024 10:58,Technical,High,Resolved,3.2,10.9,AGT-07,2,API timeout errors in production
+TKT-288,13-03-2024 14:23,Technical,High,Open,3.5,,AGT-09,,API timeout errors in production
+TKT-292,31-01-2024 08:15,Technical,High,Resolved,4.6,1.6,AGT-02,4,Dashboard not loading
+TKT-295,16-02-2024 08:31,Technical,Medium,Resolved,1,21.7,AGT-10,4,API timeout errors in production
+TKT-298,14-03-2024 13:07,Technical,High,Resolved,3.4,6.7,AGT-09,1,SSL certificate issue
+TKT-300,04-03-2024 11:46,Technical,Medium,Resolved,3.9,77.5,AGT-09,3,Error 500 on checkout page
+TKT-305,30-01-2024 09:12,Technical,Medium,Resolved,3.9,5.6,AGT-03,4,SSL certificate issue
+TKT-313,08-03-2024 11:40,Technical,Low,Escalated,4,,AGT-09,,Error 500 on checkout page
+TKT-314,03-03-2024 13:58,Technical,Medium,Resolved,2.6,9,AGT-10,3,Data sync not working
+TKT-325,22-01-2024 18:56,Technical,Critical,Escalated,4.1,,AGT-02,,Error 500 on checkout page
+TKT-326,27-01-2024 11:44,Technical,Low,Open,1.9,,AGT-02,,System login failure after update
+TKT-332,12-01-2024 12:52,Technical,Low,Resolved,3.2,13.1,AGT-11,4,API timeout errors in production
+TKT-333,09-02-2024 14:30,Technical,High,Resolved,4.5,5.3,AGT-08,4,SSL certificate issue
+TKT-334,06-01-2024 12:28,Technical,Low,Open,1.5,,AGT-08,,Mobile app crash on startup
+TKT-337,05-01-2024 16:36,Technical,Low,Resolved,4,9.3,AGT-09,5,Dashboard not loading
+TKT-342,14-03-2024 17:30,Technical,High,Resolved,1,8.5,AGT-01,4,SSL certificate issue
+TKT-343,07-01-2024 15:58,Technical,High,Resolved,4.5,4.3,AGT-05,3,Webhook not triggering
+TKT-352,23-03-2024 10:38,Technical,Critical,Escalated,1.3,,AGT-01,,Data sync not working
+TKT-355,05-02-2024 12:41,Technical,Medium,Resolved,4.8,13.4,AGT-12,3,System login failure after update
+TKT-360,15-03-2024 12:29,Technical,Medium,Open,2.5,,AGT-02,,Mobile app crash on startup
+TKT-366,19-02-2024 16:37,Technical,Low,Open,1,,AGT-05,,Data sync not working
+TKT-367,07-03-2024 17:33,Technical,Medium,Resolved,2.3,23.9,AGT-06,4,Integration broken after version upgrade
+TKT-371,25-03-2024 16:17,Technical,High,Resolved,3.1,2.2,AGT-10,5,API timeout errors in production
+TKT-372,14-01-2024 15:12,Technical,Low,Resolved,1.2,12.9,AGT-10,5,Data sync not working
+TKT-382,12-02-2024 12:03,Technical,Medium,Resolved,1.3,7.2,AGT-09,4,Mobile app crash on startup
+TKT-383,04-03-2024 15:20,Technical,Low,Open,4.9,,AGT-02,,System login failure after update
+TKT-391,29-03-2024 11:17,Technical,Critical,Open,4.8,,AGT-07,,Webhook not triggering
+TKT-395,07-03-2024 09:01,Technical,High,Open,0.9,,AGT-07,,Integration broken after version upgrade
+TKT-396,21-01-2024 12:43,Technical,High,Resolved,0.9,3.2,AGT-05,4,Error 500 on checkout page
+TKT-397,27-03-2024 16:55,Technical,Low,Resolved,3.8,38.5,AGT-04,5,Data sync not working
+TKT-400,28-03-2024 09:11,Technical,Medium,Resolved,3.7,68.1,AGT-03,3,Dashboard not loading
+TKT-402,11-03-2024 13:04,Technical,High,Resolved,1.7,1.7,AGT-12,4,SSL certificate issue
+TKT-406,24-03-2024 11:20,Technical,Low,Resolved,0.6,38,AGT-09,4,API timeout errors in production
+TKT-413,14-02-2024 11:26,Technical,Low,Resolved,4.3,31.1,AGT-11,3,API timeout errors in production
+TKT-415,26-03-2024 18:15,Technical,Medium,Resolved,1.6,12.7,AGT-02,3,Data sync not working
+TKT-417,18-01-2024 18:46,Technical,High,Resolved,4.4,4.4,AGT-06,4,Dashboard not loading
+TKT-423,03-03-2024 11:04,Technical,Low,Resolved,2,43.9,AGT-05,4,Webhook not triggering
+TKT-424,06-01-2024 18:20,Technical,High,Resolved,3.6,10.2,AGT-02,3,Database connection timeout
+TKT-426,29-01-2024 16:25,Technical,Critical,Resolved,4.1,5.4,AGT-06,1,Dashboard not loading
+TKT-427,10-01-2024 16:41,Technical,Low,Resolved,1.2,35.6,AGT-05,2,Integration broken after version upgrade
+TKT-428,15-01-2024 15:43,Technical,High,Resolved,2.5,5.5,AGT-08,3,Dashboard not loading
+TKT-436,02-03-2024 11:58,Technical,Low,Open,1.6,,AGT-02,,SSL certificate issue
+TKT-437,01-01-2024 17:33,Technical,Low,Resolved,2.7,39.4,AGT-02,4,API timeout errors in production
+TKT-445,07-03-2024 08:47,Technical,Medium,Resolved,0.5,20.3,AGT-12,5,Error 500 on checkout page
+TKT-446,05-02-2024 11:38,Technical,Critical,Resolved,2.4,60.6,AGT-04,4,Database connection timeout
+TKT-450,07-03-2024 16:00,Technical,Critical,Resolved,4.2,4.2,AGT-12,5,API timeout errors in production
+TKT-455,14-03-2024 10:03,Technical,Low,Resolved,4,26.1,AGT-09,4,Dashboard not loading
+TKT-456,30-03-2024 16:29,Technical,Critical,Resolved,3.5,3.7,AGT-06,3,Mobile app crash on startup
+TKT-457,03-02-2024 11:17,Technical,Low,Resolved,4.8,22.7,AGT-08,4,Error 500 on checkout page
+TKT-458,05-02-2024 15:11,Technical,High,Resolved,0.8,2.1,AGT-10,3,Integration broken after version upgrade
+TKT-460,21-03-2024 16:34,Technical,Medium,Resolved,1.7,20.9,AGT-12,1,API timeout errors in production
+TKT-462,12-03-2024 12:22,Technical,Medium,Resolved,2.2,15.3,AGT-01,4,Database connection timeout
+TKT-466,16-02-2024 17:33,Technical,High,Resolved,2.2,100.4,AGT-08,4,API timeout errors in production
+TKT-471,03-02-2024 10:19,Technical,Medium,Open,0.2,,AGT-01,,Dashboard not loading
+TKT-472,09-03-2024 08:44,Technical,Low,Resolved,4.7,79,AGT-08,3,Integration broken after version upgrade
+TKT-474,21-03-2024 11:33,Technical,Low,Resolved,4.1,36.7,AGT-10,5,SSL certificate issue
+TKT-478,19-01-2024 08:17,Technical,Low,Resolved,0.5,41,AGT-07,5,System login failure after update
+TKT-480,13-01-2024 16:42,Technical,High,Open,2.5,,AGT-04,,Data sync not working
+TKT-481,06-01-2024 16:33,Technical,Low,Resolved,1.4,43.1,AGT-02,5,Integration broken after version upgrade
+TKT-492,08-01-2024 13:35,Technical,High,Resolved,4.7,8.8,AGT-12,5,Data sync not working
+TKT-498,05-01-2024 12:38,Technical,Low,Escalated,2.7,,AGT-01,,Data sync not working
